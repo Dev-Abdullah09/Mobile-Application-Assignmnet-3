@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SUPPP-STUDENT
 
 A Java + XML Android student management application prepared as an Assignment 3 starter project.
@@ -23,3 +24,6 @@ Open this folder in Android Studio, allow Gradle sync, then run on an emulator o
 
 ## Important customization
 This is a standalone starter implementation. To satisfy the instruction to extend Assignment 2, merge the new `MainActivity`, database, adapter, layouts, menus and dependencies into your existing Assignment 2 project. Preserve your original authentication and splash screens, and route successful login to `MainActivity`. The demo login included here accepts any non-empty email and password; replace it with your existing Assignment 2 authentication logic before submission.
+=======
+# Mobile-Application-Assignmnet-3
+>>>>>>> 6a6e7abb49b7fd37c1f98bd405442d4e61b08bb2
