@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.example.supppstudent.app-debug-32:/menu_drawer_menu.xml.flat",
+        "source": "com.example.supppstudent.app-main-34:/menu/drawer_menu.xml"
+    },
+    {
+        "merged": "com.example.supppstudent.app-debug-32:/layout_activity_login.xml.flat",
+        "source": "com.example.supppstudent.app-main-34:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.supppstudent.app-debug-32:/layout_fragment_list.xml.flat",
+        "source": "com.example.supppstudent.app-main-34:/layout/fragment_list.xml"
+    },
+    {
+        "merged": "com.example.supppstudent.app-debug-32:/layout_activity_main.xml.flat",
+        "source": "com.example.supppstudent.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.supppstudent.app-debug-32:/menu_options_menu.xml.flat",
+        "source": "com.example.supppstudent.app-main-34:/menu/options_menu.xml"
+    },
+    {
+        "merged": "com.example.supppstudent.app-debug-32:/layout_activity_splash.xml.flat",
+        "source": "com.example.supppstudent.app-main-34:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.example.supppstudent.app-debug-32:/layout_nav_header.xml.flat",
+        "source": "com.example.supppstudent.app-main-34:/layout/nav_header.xml"
+    },
+    {
+        "merged": "com.example.supppstudent.app-debug-32:/menu_subject_context_menu.xml.flat",
+        "source": "com.example.supppstudent.app-main-34:/menu/subject_context_menu.xml"
+    },
+    {
+        "merged": "com.example.supppstudent.app-debug-32:/layout_item_record.xml.flat",
+        "source": "com.example.supppstudent.app-main-34:/layout/item_record.xml"
+    }
+]

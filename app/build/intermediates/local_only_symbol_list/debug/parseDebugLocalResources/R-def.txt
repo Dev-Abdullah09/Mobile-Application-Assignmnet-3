@@ -1,0 +1,37 @@
+R_DEF: Internal format may change without notice
+local
+id action_logout
+id action_refresh
+id action_settings
+id btnAdd
+id btnLogin
+id btnMore
+id context_delete
+id context_edit
+id drawerLayout
+id etEmail
+id etPassword
+id nav_attendance
+id nav_dashboard
+id nav_profile
+id nav_settings
+id navigationView
+id recyclerView
+id tabLayout
+id toolbar
+id tvDetail
+id tvName
+id tvSectionTitle
+id tvSummary
+id viewPager
+layout activity_login
+layout activity_main
+layout activity_splash
+layout fragment_list
+layout item_record
+layout nav_header
+menu drawer_menu
+menu options_menu
+menu subject_context_menu
+string app_name
+style Theme.SUPPPStudent

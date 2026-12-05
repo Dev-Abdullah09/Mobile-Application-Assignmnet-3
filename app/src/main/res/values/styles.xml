@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.SUPPPStudent" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#263A8B</item>
+        <item name="colorPrimaryVariant">#18265F</item>
+        <item name="colorSecondary">#00A896</item>
+        <item name="android:statusBarColor">#18265F</item>
+        <item name="android:navigationBarColor">#18265F</item>
+    </style>
+</resources>
